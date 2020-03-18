@@ -30,6 +30,16 @@ Chapter Leaders
 San Jacinto College South Campus is located at 13735 Beamer Rd, Houston, TX 77089.
 
 ==2020==
+===OWASP San Jacinto College March Meeting===
+
+'''When:''' CANCELLED
+
+'''Where:''' San Jacinto College South Campus
+
+'''Description:''' This months meeting has been cancelled. We will continue to monitor the situation concerning the SARS-CoV-2 virus and will schedule our next meeting when the school and group feel it is safe to do so. 
+
+=Past Events=
+==2020==
 ===OWASP San Jacinto College February Meeting===
 
 '''When:''' CANCELLED
@@ -38,8 +48,6 @@ San Jacinto College South Campus is located at 13735 Beamer Rd, Houston, TX 7708
 
 '''Description:''' We are currently moving to a new building! Due to construction and remodeling, our future room and current room are both unavailable. We have decided that this month's meeting will be cancelled. Please join us in March when we should be in our new room!
 
-=Past Events=
-==2020==
 ===OWASP San Jacinto College January Meeting===
 
 '''When:''' Friday, January 17th, 2020  6 P.M. - 8 P.M. 
