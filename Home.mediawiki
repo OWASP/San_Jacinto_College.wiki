@@ -25,12 +25,16 @@ Chapter Leaders
 
 '''Juice Shop:''' https://sanjac.herokuapp.com/#/
 
+=Announcements=
+==No Summer 2020 Meetings==
+Due to SARS-COV-2, we will not be able to host any physical meetings over the summer. There will be no June or July meetings. Depending when school starts up and if it will be online only, there may be no August meeting.
+
 =Upcoming Events=
 
 San Jacinto College South Campus is located at 13735 Beamer Rd, Houston, TX 77089.
 
 ==2020==
-===OWASP San Jacinto College June Meeting===
+===OWASP San Jacinto College August Meeting===
 
 '''When:''' TBD
 
