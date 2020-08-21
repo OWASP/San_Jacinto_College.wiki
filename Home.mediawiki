@@ -1,11 +1,3 @@
-{{Chapter Template|chaptername=San Jacinto College|extra=The chapter leaders are [mailto:christen.susko@owasp.org Christen Susko], [mailto:jerry.caston@owasp.org Jerry Caston] and [mailto:paul.morgan@owasp.org Paul Morgan].
-
-'''Mentor – Joseph Konieczka'''
-<br/>
-'''Faculty Leader - Jim Meeks'''
-<br/>
-'''Faculty Advisor – Terry McGregor'''
-}}
 =OWASP San Jacinto College=
 Welcome to the San Jacinto College chapter homepage! 
 
@@ -26,24 +18,32 @@ Chapter Leaders
 '''Juice Shop:''' https://sanjac.herokuapp.com/#/
 
 =Announcements=
-==No Summer 2020 Meetings==
-Due to SARS-COV-2, we will not be able to host any physical meetings over the summer. There will be no June or July meetings. Depending when school starts up and if it will be online only, there may be no August meeting.
+==Online Meetings==
+We are currently talking about holding meetings via Discord or other VOIP options. 
 
 =Upcoming Events=
 
 San Jacinto College South Campus is located at 13735 Beamer Rd, Houston, TX 77089.
 
 ==2020==
-===OWASP San Jacinto College August Meeting===
+===OWASP San Jacinto College September Meeting===
 
 '''When:''' TBD
+
+'''Where:''' Discord
+
+'''Description:''' We are currently talking about holding meetings via Discord or other VOIP options.
+
+=Past Events=
+==2020==
+===OWASP San Jacinto College August Meeting===
+
+'''When:''' CANCELLED
 
 '''Where:''' San Jacinto College South Campus
 
 '''Description:''' This months meeting is TBD. We will continue to monitor the situation concerning the SARS-CoV-2 virus and will schedule our next meeting when the school and group feel it is safe to do so. 
 
-=Past Events=
-==2020==
 ===OWASP San Jacinto College May Meeting===
 
 '''When:''' CANCELLED
